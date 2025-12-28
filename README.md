@@ -3,7 +3,6 @@
 
 ## Project Overview
 
-```
 This project focuses on deepfake image detection using deep learning techniques. With the rapid growth of manipulated media, identifying fake images has become a critical challenge. In this work, two lightweight and practical models are implemented and evaluated:
 
 A custom Convolutional Neural Network (CNN) trained using K-Fold Cross Validation
@@ -12,12 +11,9 @@ A MobileNetV2 model using transfer learning
 
 The project prioritizes simplicity, reproducibility, and low computational cost, making it suitable for academic and resource-constrained environments.
 
-```
-
 
 ## Objectives
 
-```
 To detect whether a facial image is real or deepfake
 
 To compare a custom CNN (with K-Fold validation) against MobileNetV2
@@ -26,7 +22,6 @@ To analyze model behavior using Grad-CAM visualization
 
 To evaluate performance under limited hardware constraints
 
-```
 
 ## Models Used
 
@@ -82,7 +77,7 @@ NumPy, OpenCV
 Grad-CAM
 
 Google Colab / Local GPU
-
+```
 📁 Project Structure
 ├── cnn_kfold.ipynb
 ├── mobilenetv2.ipynb
@@ -91,7 +86,16 @@ Google Colab / Local GPU
 │   ├── real/
 │   └── fake/
 └── README.md
+```
 
+## Output
+# MobilenetV2 Model output:
+
+<img width="1044" height="570" alt="image" src="https://github.com/user-attachments/assets/4861f53b-ede9-4c23-b9e8-5729d2891c06" />
+
+# CNN K-Fold Model output:
+
+<img width="945" height="481" alt="image" src="https://github.com/user-attachments/assets/dcb98976-1648-4c53-a9a5-790711694edf" />
 
 
 ## Limitations
